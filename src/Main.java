@@ -7,6 +7,7 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
 
         VehicleRegistry registry = VehicleRegistry.get();
+        System.out.println("Один экземпляр реестра: " + (registry == VehicleRegistry.get()));
 
         while (true) {
 
